@@ -8,3 +8,6 @@ build
 dist/
 .ruff_cache/
 .mypy_cache/
+keystore.properties
+*.jks
+\*.db
