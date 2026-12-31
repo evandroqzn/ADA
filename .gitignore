@@ -11,3 +11,4 @@ dist/
 keystore.properties
 *.jks
 \*.db
+CDD.txt
